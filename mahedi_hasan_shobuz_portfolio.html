@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahedi Hasan Shobuz — AI/ML Researcher &amp; Computer Engineering Student</title>
+  <meta name="description" content="Personal portfolio of Mahedi Hasan Shobuz — AI/ML Researcher & Computer Engineering Student at North South University, Dhaka, Bangladesh." />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            midnight: '#0b1120',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-900 dark:bg-[#0b1120] dark:text-slate-100 font-sans antialiased selection:bg-indigo-500/30 selection:text-indigo-600 dark:selection:text-indigo-300 transition-colors duration-300 overflow-x-hidden">
+
+  <!-- ================= STICKY NAVIGATION BAR ================= -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/80 dark:bg-[#0b1120]/80 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-1 text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white group">
+          <span id="nav-brand">M.H. Shobuz</span><span class="text-indigo-600 dark:text-cyan-400 group-hover:text-indigo-400 transition-colors">.</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+          <a href="#about" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">About</a>
+          <a href="#projects" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Projects</a>
+          <a href="#publications" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Publications</a>
+          <a href="#experience" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Experience</a>
+          <a href="#skills" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Skills</a>
+          <a href="#contact" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-2.5">
+          <a id="nav-cv-btn" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-sm shadow-indigo-600/20 transition-all">
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+            <span>CV / Resume</span>
+          </a>
+
+          <button id="theme-toggle" type="button" aria-label="Toggle Dark/Light Theme" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700/80 border border-slate-200 dark:border-slate-700/60 transition-all">
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+            <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" class="md:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700/80 border border-slate-200 dark:border-slate-700/60 transition-all">
+            <i data-lucide="menu" id="menu-open-icon" class="w-5 h-5"></i>
+            <i data-lucide="x" id="menu-close-icon" class="w-5 h-5 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0b1120] px-4 pt-2 pb-5 space-y-1">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">About</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Projects</a>
+      <a href="#publications" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Publications</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Experience</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Skills</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Contact</a>
+      <a id="mobile-cv-btn" href="#" target="_blank" rel="noopener noreferrer" class="mobile-nav-link w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 text-white text-sm font-semibold">
+        <i data-lucide="file-text" class="w-4 h-4"></i>
+        <span>CV / Resume</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="relative pt-14 pb-20 sm:pt-24 sm:pb-28 overflow-hidden">
+      <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[40rem] h-[22rem] bg-gradient-to-r from-indigo-500/20 via-cyan-500/15 to-emerald-500/10 blur-3xl rounded-full"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="hero-container" class="flex flex-col-reverse lg:flex-row items-start lg:items-center justify-between gap-10"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-indigo-600 dark:text-cyan-400 font-semibold">01. About</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Background &amp; Education</h2>
+        </div>
+        <div id="about-container" class="grid grid-cols-1 lg:grid-cols-12 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-indigo-600 dark:text-cyan-400 font-semibold">02. Portfolio</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Featured Projects</h2>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex flex-wrap gap-2" id="project-filters" role="tablist" aria-label="Filter projects by category">
+            <button data-filter="all" class="filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-indigo-600 text-white transition-all">All</button>
+            <button data-filter="ai" class="filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-all">AI/ML</button>
+            <button data-filter="nlp" class="filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-all">NLP</button>
+            <button data-filter="cv" class="filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-all">Computer Vision</button>
+            <button data-filter="web" class="filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-all">Web</button>
+          </div>
+        </div>
+
+        <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ================= PUBLICATIONS SECTION ================= -->
+    <section id="publications" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-indigo-600 dark:text-cyan-400 font-semibold">03. Research</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Publications</h2>
+        </div>
+        <div id="publications-container" class="grid grid-cols-1 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE SECTION ================= -->
+    <section id="experience" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-indigo-600 dark:text-cyan-400 font-semibold">04. Journey</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Experience &amp; Training</h2>
+        </div>
+        <div id="experience-container" class="space-y-5"></div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNICAL SKILLS SECTION ================= -->
+    <section id="skills" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-indigo-600 dark:text-cyan-400 font-semibold">05. Toolkit</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Technical Skills</h2>
+        </div>
+        <div id="skills-container" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-indigo-600 dark:text-cyan-400 font-semibold">06. Get in Touch</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Contact Me</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div id="contact-info-container" class="lg:col-span-5 space-y-5"></div>
+
+          <div class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 shadow-sm">
+            <form id="contact-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-name" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">Name</label>
+                  <input type="text" id="contact-name" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-[#0b1120] border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">Email</label>
+                  <input type="email" id="contact-email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-[#0b1120] border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                </div>
+              </div>
+              <div>
+                <label for="contact-message" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">Message</label>
+                <textarea id="contact-message" rows="4" required placeholder="Write your message here..." class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-[#0b1120] border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all resize-none"></textarea>
+              </div>
+              <div class="flex flex-wrap items-center gap-3">
+                <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm shadow-lg shadow-indigo-600/20 transition-all">
+                  <span>Send Message</span>
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+                <a id="mailto-fallback" href="mailto:your.email@gmail.com" class="inline-flex items-center gap-1.5 text-xs font-mono text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  <span>Or open in email client</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p id="footer-copy" class="text-sm text-slate-500 dark:text-slate-400">&copy; 2026 Mahedi Hasan Shobuz. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <button id="open-editor-btn" type="button" title="Shortcut: Ctrl + Shift + E" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-cyan-400 bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 transition-all">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          <span>Manage / Edit Portfolio</span>
+        </button>
+        <a href="#top" class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">
+          <span>Top</span>
+          <i data-lucide="arrow-up" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= VISUAL QUICK EDIT & EXPORT MODAL ================= -->
+  <div id="editor-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-4 bg-slate-950/80 backdrop-blur-sm">
+    <div class="w-full max-w-5xl max-h-[92vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex flex-wrap items-center justify-between gap-3 px-5 py-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60">
+        <div class="flex items-center gap-2.5">
+          <div class="p-2 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-cyan-400">
+            <i data-lucide="wand-2" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Portfolio Quick Editor</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Changes preview live. Download updated <code class="font-mono">index.html</code> to upload to GitHub Pages.</p>
+          </div>
+        </div>
+        <button id="close-editor-btn" type="button" aria-label="Close Editor" class="p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Editor Tabs -->
+      <div id="editor-tabs" class="flex items-center gap-1.5 px-5 py-3 border-b border-slate-200 dark:border-slate-800 overflow-x-auto bg-white dark:bg-slate-900">
+        <button data-tab="profile" class="editor-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap bg-indigo-600 text-white transition-all">Profile &amp; Links</button>
+        <button data-tab="about" class="editor-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">About &amp; Education</button>
+        <button data-tab="projects" class="editor-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">Projects</button>
+        <button data-tab="publications" class="editor-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">Publications</button>
+        <button data-tab="skills" class="editor-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">Skills</button>
+        <button data-tab="experience" class="editor-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">Experience</button>
+      </div>
+
+      <!-- Editor Body -->
+      <div id="editor-body" class="flex-1 overflow-y-auto p-5 space-y-5 bg-slate-50/50 dark:bg-[#0b1120]/60"></div>
+
+      <!-- Modal Footer Actions -->
+      <div class="flex flex-wrap items-center justify-between gap-3 px-5 py-4 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950/60">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="copy-json-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-all">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span>Copy JSON Config</span>
+          </button>
+          <button id="reset-data-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-rose-500/10 hover:bg-rose-500/20 text-rose-600 dark:text-rose-400 transition-all">
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+            <span id="reset-btn-label">Reset to Default</span>
+          </button>
+        </div>
+
+        <button id="download-html-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white text-xs sm:text-sm font-semibold shadow-lg shadow-indigo-600/25 transition-all">
+          <i data-lucide="download" class="w-4 h-4"></i>
+          <span>Download Updated index.html</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION ================= -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-xl border border-slate-700 dark:border-slate-200">
+      <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 dark:text-emerald-600 shrink-0"></i>
+      <span id="toast-message" class="text-sm font-medium">Done!</span>
+    </div>
+  </div>
+
+  <!-- ================= CENTRALIZED DATA & APPLICATION LOGIC ================= -->
+  <script>
+    /**
+     * =========================================================================
+     * CENTRALIZED PORTFOLIO DATA — EDIT HERE OR USE THE VISUAL EDITOR (Ctrl+Shift+E)
+     * =========================================================================
+     */
+    /* === PORTFOLIO_DATA_START === */
+    const PORTFOLIO_DATA = {
+      "profile": {
+        "name": "Mahedi Hasan Shobuz",
+        "shortName": "M.H. Shobuz",
+        "role": "AI/ML Researcher & Computer Engineering Student",
+        "tagline": "Building applied Deep Learning, Low-Resource NLP, Computer Vision, and Privacy-Preserving Federated Learning systems.",
+        "location": "Dhaka, Bangladesh",
+        "email": "your.email@gmail.com",
+        "cvLink": "#",
+        "statusText": "Open to AI/ML & Software Engineering Opportunities",
+        "avatarInitials": "MS",
+        "avatarUrl": ""
+      },
+      "socials": [
+        { "name": "GitHub", "url": "https://github.com/shobuz123", "icon": "github" },
+        { "name": "LinkedIn", "url": "https://linkedin.com/in/your-username", "icon": "linkedin" },
+        { "name": "Google Scholar", "url": "https://scholar.google.com/", "icon": "graduation-cap" },
+        { "name": "ORCID", "url": "https://orcid.org/", "icon": "badge-check" },
+        { "name": "Kaggle", "url": "https://kaggle.com/", "icon": "trophy" },
+        { "name": "Hugging Face", "url": "https://huggingface.co/", "icon": "sparkles" }
+      ],
+      "about": {
+        "bioParagraphs": [
+          "I am Mahedi Hasan Shobuz, an undergraduate Computer Science & Engineering student at North South University (Department of Electrical and Computer Engineering) in Dhaka, Bangladesh.",
+          "My work focuses on bridging academic AI research with deployable software—ranging from bidirectional Bangla regional dialect translation and speech recognition to edge-ready computer vision and federated learning pipelines."
+        ],
+        "researchInterests": [
+          "Natural Language Processing",
+          "Bangla Dialect Translation",
+          "Computer Vision",
+          "Federated Learning",
+          "Deep Learning"
+        ],
+        "education": [
+          {
+            "degree": "B.Sc. in Computer Science & Engineering (ECE Dept.)",
+            "institution": "North South University, Dhaka, Bangladesh",
+            "period": "Undergraduate • Ongoing",
+            "details": "Focused on Artificial Intelligence, Machine Learning, Natural Language Processing, and Software Engineering."
+          }
+        ]
+      },
+      "projects": [
+        {
+          "id": "proj-1",
+          "title": "Bangladeshi Taka Note Detection API",
+          "category": "cv",
+          "date": "2026",
+          "description": "Real-time Bangladeshi currency note detection powered by YOLOv11, exposed through a high-performance FastAPI service and containerized with Docker for seamless deployment.",
+          "tags": ["YOLOv11", "FastAPI", "Docker", "Computer Vision"],
+          "github": "https://github.com/shobuz123",
+          "demo": "https://github.com/shobuz123"
+        },
+        {
+          "id": "proj-2",
+          "title": "IMDB Sentiment Analysis Comparative Study",
+          "category": "nlp",
+          "date": "2026",
+          "description": "End-to-end empirical benchmark comparing classical text representations (TF-IDF, Word2Vec) against fine-tuned transformer architectures (BERT) in PyTorch.",
+          "tags": ["TF-IDF", "Word2Vec", "BERT", "PyTorch"],
+          "github": "https://github.com/shobuz123",
+          "demo": "https://kaggle.com/"
+        },
+        {
+          "id": "proj-3",
+          "title": "Privacy-Preserving Violence Detection",
+          "category": "ai",
+          "date": "2026",
+          "description": "Federated Learning framework combining VideoMAE, LLaVA/CLIP guidance, and FedAvg to detect violent activities on edge devices without centralizing sensitive video feeds.",
+          "tags": ["VideoMAE", "LLaVA/CLIP", "FedAvg", "Edge AI"],
+          "github": "https://github.com/shobuz123",
+          "demo": "#publications"
+        },
+        {
+          "id": "proj-4",
+          "title": "AI Sentiment Analyzer Web App",
+          "category": "web",
+          "date": "2025",
+          "description": "Interactive NLP web application built with Python and Streamlit for real-time text sentiment classification, confidence visualization, and batch analysis.",
+          "tags": ["Python", "Streamlit", "NLP", "Web App"],
+          "github": "https://github.com/shobuz123",
+          "demo": "https://github.com/shobuz123"
+        }
+      ],
+      "publications": [
+        {
+          "id": "pub-1",
+          "title": "Bidirectional Bangla Dialect Translation using Fine-Tuned Seq2Seq Models",
+          "venue": "29th IEEE ICCIT 2026",
+          "year": "2026",
+          "status": "Presented",
+          "authors": "Mahedi Hasan Shobuz et al.",
+          "summary": "Fine-tuned multilingual Seq2Seq architectures for bidirectional translation between Standard Bangla and regional Bangladeshi dialects.",
+          "paperUrl": "#",
+          "codeUrl": "https://github.com/shobuz123"
+        },
+        {
+          "id": "pub-2",
+          "title": "Any-to-Any Speech and Text Translation Across Bangladeshi Regional Dialects",
+          "venue": "VarDial 2027 Workshop at EACL 2027",
+          "year": "2027",
+          "status": "Submitted",
+          "authors": "Mahedi Hasan Shobuz et al.",
+          "summary": "Unified speech-to-text and text-to-text translation benchmark spanning multiple regional Bangladeshi dialects.",
+          "paperUrl": "#",
+          "codeUrl": "https://github.com/shobuz123"
+        },
+        {
+          "id": "pub-3",
+          "title": "Auditing Rule-Based Algorithm Advisors & Deep/Optical Neural Networks",
+          "venue": "IEEE QPAIN 2027",
+          "year": "2027",
+          "status": "Submitted",
+          "authors": "Mahedi Hasan Shobuz et al.",
+          "summary": "Systematic evaluation and auditing of rule-based algorithmic advisors alongside deep and optical neural network architectures.",
+          "paperUrl": "#",
+          "codeUrl": "https://github.com/shobuz123"
+        }
+      ],
+      "skills": [
+        {
+          "category": "Languages",
+          "items": ["Python", "C", "C++", "SQL", "HTML/CSS", "JavaScript", "ARM/MIPS Assembly"]
+        },
+        {
+          "category": "AI, ML & NLP",
+          "items": ["PyTorch", "TensorFlow", "Hugging Face Transformers", "PEFT/LoRA", "DPO", "YOLOv11", "Scikit-learn", "OpenCV"]
+        },
+        {
+          "category": "Backend & Deployment",
+          "items": ["FastAPI", "Flask", "Docker", "Streamlit", "REST APIs", "Git/GitHub"]
+        },
+        {
+          "category": "Platforms & Research",
+          "items": ["Google Colab", "Kaggle", "LaTeX/Overleaf", "Linux"]
+        }
+      ],
+      "experience": [
+        {
+          "role": "Undergraduate Researcher",
+          "organization": "North South University — ECE Department",
+          "period": "2025 – Present",
+          "highlights": [
+            "Conducting applied research in Low-Resource NLP, Bangla regional dialect translation, and privacy-preserving federated learning.",
+            "Co-authored and presented research at IEEE ICCIT 2026 with active submissions to VarDial 2027 (EACL) and IEEE QPAIN 2027."
+          ]
+        },
+        {
+          "role": "AI Engineering Bootcamp Fellow",
+          "organization": "Ostad",
+          "period": "2025 – 2026",
+          "highlights": [
+            "Built end-to-end production ML pipelines covering computer vision, NLP fine-tuning, FastAPI model serving, and Docker containerization.",
+            "Completed hands-on capstone deployments including the Bangladeshi Taka Note Detection API and AI Sentiment Analyzer."
+          ]
+        }
+      ]
+    };
+    /* === PORTFOLIO_DATA_END === */
+
+    // Deep clone default data for Reset functionality
+    const DEFAULT_DATA = JSON.parse(JSON.stringify(PORTFOLIO_DATA));
+    let state = JSON.parse(JSON.stringify(PORTFOLIO_DATA));
+    let activeProjectFilter = "all";
+    let activeEditorTab = "profile";
+    let resetArmed = false;
+    let resetTimer = null;
+
+    // HTML Escape Helper
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    // Toast Helper
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = msg;
+      toast.classList.remove("translate-y-20", "opacity-0", "pointer-events-none");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("translate-y-20", "opacity-0", "pointer-events-none");
+      }, 3500);
+    }
+
+    // Safe Clipboard Copy (works inside iFrames)
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (err) {
+        showToast("Could not copy automatically.");
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Category label mapping
+    const CATEGORY_LABELS = {
+      ai: "AI/ML",
+      nlp: "NLP",
+      cv: "Computer Vision",
+      web: "Web"
+    };
+
+    // ================= RENDER FUNCTIONS =================
+    function renderAll() {
+      const p = state.profile;
+      document.title = `${p.name} — ${p.role}`;
+      document.getElementById("nav-brand").textContent = p.shortName || p.name;
+      document.getElementById("nav-cv-btn").href = p.cvLink || "#";
+      document.getElementById("mobile-cv-btn").href = p.cvLink || "#";
+      document.getElementById("mailto-fallback").href = `mailto:${p.email}`;
+      document.getElementById("footer-copy").innerHTML = `&copy; ${new Date().getFullYear()} ${esc(p.name)}. All rights reserved.`;
+
+      renderHero();
+      renderAbout();
+      renderProjects();
+      renderPublications();
+      renderExperience();
+      renderSkills();
+      renderContactInfo();
+
+      lucide.createIcons();
+    }
+
+    function renderHero() {
+      const p = state.profile;
+      const avatarHtml = p.avatarUrl
+        ? `<img src="${esc(p.avatarUrl)}" alt="${esc(p.name)}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-32 h-32 sm:w-44 sm:h-44 rounded-3xl object-cover border-2 border-indigo-500/40 shadow-2xl shadow-indigo-500/20" />
+           <div style="display:none;" class="w-32 h-32 sm:w-44 sm:h-44 rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-500 to-cyan-500 flex items-center justify-center text-white text-4xl sm:text-5xl font-extrabold tracking-tight shadow-2xl shadow-indigo-500/25 border border-white/20">${esc(p.avatarInitials || "MS")}</div>`
+        : `<div class="w-32 h-32 sm:w-44 sm:h-44 rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-500 to-cyan-500 flex items-center justify-center text-white text-4xl sm:text-5xl font-extrabold tracking-tight shadow-2xl shadow-indigo-500/25 border border-white/20">${esc(p.avatarInitials || "MS")}</div>`;
+
+      const socialsHtml = state.socials
+        .map(
+          (s) => `
+          <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm border border-slate-200 dark:border-slate-800 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 hover:border-indigo-500/40 transition-all">
+            <i data-lucide="${esc(s.icon || "link")}" class="w-4 h-4"></i>
+            <span>${esc(s.name)}</span>
+          </a>`
+        )
+        .join("");
+
+      document.getElementById("hero-container").innerHTML = `
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-400 text-xs sm:text-sm font-medium mb-6">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            ${esc(p.statusText)}
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+            ${esc(p.name)}
+          </h1>
+          <p class="mt-3 text-lg sm:text-2xl font-semibold bg-gradient-to-r from-indigo-600 to-cyan-600 dark:from-indigo-400 dark:to-cyan-400 bg-clip-text text-transparent">
+            ${esc(p.role)}
+          </p>
+          <div class="mt-3 inline-flex items-center gap-1.5 text-sm font-mono text-slate-500 dark:text-slate-400">
+            <i data-lucide="map-pin" class="w-4 h-4 text-indigo-500 dark:text-cyan-400"></i>
+            <span>${esc(p.location)}</span>
+          </div>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+            ${esc(p.tagline)}
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm shadow-lg shadow-indigo-600/20 transition-all">
+              <span>Explore Projects</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <button type="button" onclick="copyTextToClipboard('${esc(p.email)}', 'Email copied to clipboard!')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 font-medium text-sm border border-slate-200 dark:border-slate-700/80 transition-all">
+              <i data-lucide="copy" class="w-4 h-4 text-cyan-600 dark:text-cyan-400"></i>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="mt-8 flex flex-wrap items-center gap-2.5">
+            ${socialsHtml}
+          </div>
+        </div>
+
+        <div class="shrink-0">
+          ${avatarHtml}
+        </div>
+      `;
+    }
+
+    function renderAbout() {
+      const bioHtml = state.about.bioParagraphs
+        .map((para) => `<p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">${esc(para)}</p>`)
+        .join("");
+
+      const interestsHtml = state.about.researchInterests
+        .map(
+          (tag) =>
+            `<span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-indigo-500/10 text-indigo-700 dark:text-cyan-300 border border-indigo-500/20">${esc(tag)}</span>`
+        )
+        .join("");
+
+      const eduHtml = state.about.education
+        .map(
+          (edu) => `
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-indigo-600 dark:text-cyan-400">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                ${esc(edu.period)}
+              </span>
+            </div>
+            <h4 class="mt-2 text-base sm:text-lg font-bold text-slate-900 dark:text-white">${esc(edu.degree)}</h4>
+            <p class="mt-1 text-sm font-medium text-slate-700 dark:text-slate-300">${esc(edu.institution)}</p>
+            ${edu.details ? `<p class="mt-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">${esc(edu.details)}</p>` : ""}
+          </div>`
+        )
+        .join("");
+
+      document.getElementById("about-container").innerHTML = `
+        <div class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="user-round" class="w-5 h-5 text-indigo-500 dark:text-cyan-400"></i>
+            Who I Am
+          </h3>
+          <div class="space-y-3">${bioHtml}</div>
+          <div class="pt-5 border-t border-slate-200 dark:border-slate-800">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 font-semibold mb-3">Research Interests</h4>
+            <div class="flex flex-wrap gap-2">${interestsHtml}</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="book-open" class="w-5 h-5 text-indigo-500 dark:text-cyan-400"></i>
+            Education
+          </h3>
+          <div class="space-y-4">${eduHtml}</div>
+        </div>
+      `;
+    }
+
+    function renderProjects() {
+      const filtered = state.projects.filter(
+        (item) => activeProjectFilter === "all" || item.category === activeProjectFilter
+      );
+
+      if (!filtered.length) {
+        document.getElementById("projects-container").innerHTML = `
+          <div class="col-span-full p-8 text-center rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-sm">
+            No projects in this category yet. Open the Quick Editor (<kbd class="font-mono">Ctrl+Shift+E</kbd>) to add one!
+          </div>`;
+        return;
+      }
+
+      document.getElementById("projects-container").innerHTML = filtered
+        .map((proj) => {
+          const catLabel = CATEGORY_LABELS[proj.category] || proj.category;
+          const tagsHtml = (proj.tags || [])
+            .map((t) => `<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${esc(t)}</span>`)
+            .join("");
+
+          return `
+            <article class="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 hover:-translate-y-1 transition-all shadow-sm">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="text-xs font-mono font-semibold text-indigo-700 dark:text-cyan-300 bg-indigo-500/10 dark:bg-cyan-500/10 px-2.5 py-1 rounded-lg">${esc(catLabel)}</span>
+                  <span class="text-xs font-mono text-slate-500 dark:text-slate-400">${esc(proj.date || "")}</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">${esc(proj.title)}</h3>
+                <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${esc(proj.description)}</p>
+                <div class="mt-4 flex flex-wrap gap-2">${tagsHtml}</div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center gap-3">
+                ${proj.github ? `<a href="${esc(proj.github)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 transition-colors"><i data-lucide="github" class="w-3.5 h-3.5"></i>GitHub</a>` : ""}
+                ${proj.demo ? `<a href="${esc(proj.demo)}" ${proj.demo.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : ""} class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-indigo-600/10 hover:bg-indigo-600/20 text-indigo-700 dark:text-cyan-400 transition-colors"><i data-lucide="external-link" class="w-3.5 h-3.5"></i>Live Demo / Details</a>` : ""}
+              </div>
+            </article>`;
+        })
+        .join("");
+    }
+
+    function renderPublications() {
+      document.getElementById("publications-container").innerHTML = state.publications
+        .map((pub) => {
+          const isPresented = pub.status === "Presented" || pub.status === "Published";
+          const badgeClass = isPresented
+            ? "bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-500/20"
+            : "bg-amber-500/10 text-amber-700 dark:text-amber-400 border-amber-500/20";
+          const iconName = isPresented ? "check-circle-2" : "clock";
+
+          return `
+            <article class="p-6 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 hover:border-indigo-500/40 transition-all shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono font-semibold border ${badgeClass}">
+                    <i data-lucide="${iconName}" class="w-3.5 h-3.5"></i>
+                    ${esc(pub.status)} • ${esc(pub.year)}
+                  </span>
+                </div>
+                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">${esc(pub.title)}</h3>
+                <p class="mt-2 text-xs font-mono text-indigo-600 dark:text-cyan-400 font-medium">${esc(pub.venue)}</p>
+                <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">${esc(pub.authors)}</p>
+                <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${esc(pub.summary)}</p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap gap-2.5">
+                ${pub.paperUrl ? `<a href="${esc(pub.paperUrl)}" ${pub.paperUrl.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : ""} class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-500/10 text-indigo-700 dark:text-cyan-400 hover:bg-indigo-500/20 transition-colors"><i data-lucide="file-text" class="w-3.5 h-3.5"></i>Paper</a>` : ""}
+                ${pub.codeUrl ? `<a href="${esc(pub.codeUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"><i data-lucide="code-2" class="w-3.5 h-3.5"></i>Code</a>` : ""}
+              </div>
+            </article>`;
+        })
+        .join("");
+    }
+
+    function renderExperience() {
+      document.getElementById("experience-container").innerHTML = state.experience
+        .map((exp) => {
+          const highlightsHtml = (exp.highlights || [])
+            .map((h) => `<li class="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-500 dark:bg-cyan-400 shrink-0"></span><span>${esc(h)}</span></li>`)
+            .join("");
+          return `
+            <div class="p-6 sm:p-7 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 dark:text-white">${esc(exp.role)}</h3>
+                  <p class="text-sm font-medium text-indigo-600 dark:text-cyan-400">${esc(exp.organization)}</p>
+                </div>
+                <span class="inline-flex items-center self-start sm:self-center px-3 py-1 rounded-full text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${esc(exp.period)}</span>
+              </div>
+              <ul class="mt-4 space-y-2">${highlightsHtml}</ul>
+            </div>`;
+        })
+        .join("");
+    }
+
+    function renderSkills() {
+      document.getElementById("skills-container").innerHTML = state.skills
+        .map((group) => {
+          const itemsHtml = (group.items || [])
+            .map((item) => `<span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60">${esc(item)}</span>`)
+            .join("");
+          return `
+            <div class="p-6 rounded-2xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-slate-800 shadow-sm">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-4 flex items-center gap-2">
+                <i data-lucide="layers" class="w-4 h-4 text-indigo-500 dark:text-cyan-400"></i>
+                ${esc(group.category)}
+              </h3>
+              <div class="flex flex-wrap gap-2">${itemsHtml}</div>
+            </div>`;
+        })
+        .join("");
+    }
+
+    function renderContactInfo() {
+      const p = state.profile;
+      const socialsHtml = state.socials
+        .map(
+          (s) => `
+          <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-indigo-500/40 transition-all">
+            <i data-lucide="${esc(s.icon || "link")}" class="w-4 h-4"></i>
+            <span>${esc(s.name)}</span>
+          </a>`
+        )
+        .join("");
+
+      document.getElementById("contact-info-container").innerHTML = `
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+          Interested in collaborating on AI/ML or NLP research, discussing software engineering roles, or connecting on new projects? Feel free to reach out.
+        </p>
+
+        <div class="space-y-3">
+          <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
+            <div class="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-cyan-400">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-xs font-mono text-slate-500 dark:text-slate-400">Location</p>
+              <p class="text-sm font-medium text-slate-900 dark:text-white">${esc(p.location)}</p>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
+            <div class="flex items-center gap-3.5 min-w-0">
+              <div class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 shrink-0">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400">Email</p>
+                <p class="text-sm font-medium text-slate-900 dark:text-white truncate">${esc(p.email)}</p>
+              </div>
+            </div>
+            <button type="button" onclick="copyTextToClipboard('${esc(p.email)}', 'Email copied!')" class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-slate-800 hover:bg-indigo-600 hover:text-white text-slate-700 dark:text-slate-300 transition-colors shrink-0">
+              Copy
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-2">${socialsHtml}</div>
+      `;
+    }
+
+    // ================= VISUAL EDITOR RENDERER =================
+    const INPUT_CLS = "w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50";
+    const LABEL_CLS = "block text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1";
+
+    function renderEditorTab() {
+      const body = document.getElementById("editor-body");
+
+      if (activeEditorTab === "profile") {
+        const p = state.profile;
+        body.innerHTML = `
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white">Basic Profile</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div><label class="${LABEL_CLS}">Full Name</label><input class="${INPUT_CLS}" value="${esc(p.name)}" oninput="updateProfile('name', this.value)" /></div>
+              <div><label class="${LABEL_CLS}">Short Brand Name</label><input class="${INPUT_CLS}" value="${esc(p.shortName)}" oninput="updateProfile('shortName', this.value)" /></div>
+              <div class="sm:col-span-2"><label class="${LABEL_CLS}">Role / Headline</label><input class="${INPUT_CLS}" value="${esc(p.role)}" oninput="updateProfile('role', this.value)" /></div>
+              <div class="sm:col-span-2"><label class="${LABEL_CLS}">Tagline / Bio Summary</label><textarea rows="2" class="${INPUT_CLS}" oninput="updateProfile('tagline', this.value)">${esc(p.tagline)}</textarea></div>
+              <div><label class="${LABEL_CLS}">Location</label><input class="${INPUT_CLS}" value="${esc(p.location)}" oninput="updateProfile('location', this.value)" /></div>
+              <div><label class="${LABEL_CLS}">Email</label><input class="${INPUT_CLS}" value="${esc(p.email)}" oninput="updateProfile('email', this.value)" /></div>
+              <div><label class="${LABEL_CLS}">CV / Resume Link (PDF URL)</label><input class="${INPUT_CLS}" value="${esc(p.cvLink)}" oninput="updateProfile('cvLink', this.value)" /></div>
+              <div><label class="${LABEL_CLS}">Status Badge Text</label><input class="${INPUT_CLS}" value="${esc(p.statusText)}" oninput="updateProfile('statusText', this.value)" /></div>
+              <div><label class="${LABEL_CLS}">Avatar Initials</label><input class="${INPUT_CLS}" value="${esc(p.avatarInitials)}" oninput="updateProfile('avatarInitials', this.value)" /></div>
+              <div><label class="${LABEL_CLS}">Avatar Image URL (Optional)</label><input class="${INPUT_CLS}" placeholder="https://..." value="${esc(p.avatarUrl)}" oninput="updateProfile('avatarUrl', this.value)" /></div>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Social Links</h4>
+              <button type="button" onclick="addSocial()" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500">+ Add Link</button>
+            </div>
+            <div class="space-y-2.5">
+              ${state.socials
+                .map(
+                  (s, i) => `
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800">
+                  <input class="${INPUT_CLS} sm:col-span-3" placeholder="Name" value="${esc(s.name)}" oninput="updateSocial(${i}, 'name', this.value)" />
+                  <input class="${INPUT_CLS} sm:col-span-5" placeholder="https://..." value="${esc(s.url)}" oninput="updateSocial(${i}, 'url', this.value)" />
+                  <input class="${INPUT_CLS} sm:col-span-3" placeholder="Lucide icon (e.g. github)" value="${esc(s.icon)}" oninput="updateSocial(${i}, 'icon', this.value)" />
+                  <button type="button" onclick="deleteSocial(${i})" class="sm:col-span-1 px-2.5 py-2 rounded-lg bg-rose-500/10 text-rose-500 hover:bg-rose-500/20 text-xs font-semibold">Del</button>
+                </div>`
+                )
+                .join("")}
+            </div>
+          </div>`;
+      } else if (activeEditorTab === "about") {
+        body.innerHTML = `
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white">Bio &amp; Research Interests</h4>
+            <div>
+              <label class="${LABEL_CLS}">Bio Paragraphs (Separate paragraphs with a blank line)</label>
+              <textarea rows="5" class="${INPUT_CLS}" oninput="updateBio(this.value)">${esc(state.about.bioParagraphs.join("\n\n"))}</textarea>
+            </div>
+            <div>
+              <label class="${LABEL_CLS}">Research Interests (Comma-separated)</label>
+              <input class="${INPUT_CLS}" value="${esc(state.about.researchInterests.join(", "))}" oninput="updateInterests(this.value)" />
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="text-sm font-bold text-slate-900 dark:text-white">Education</h4>
+              <button type="button" onclick="addEducation()" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500">+ Add Education</button>
+            </div>
+            ${state.about.education
+              .map(
+                (edu, i) => `
+              <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 space-y-2.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <input class="${INPUT_CLS}" placeholder="Degree" value="${esc(edu.degree)}" oninput="updateEducation(${i}, 'degree', this.value)" />
+                  <input class="${INPUT_CLS}" placeholder="Period (e.g. 2022 - 2026)" value="${esc(edu.period)}" oninput="updateEducation(${i}, 'period', this.value)" />
+                  <input class="${INPUT_CLS} sm:col-span-2" placeholder="Institution" value="${esc(edu.institution)}" oninput="updateEducation(${i}, 'institution', this.value)" />
+                  <textarea rows="2" class="${INPUT_CLS} sm:col-span-2" placeholder="Details / CGPA" oninput="updateEducation(${i}, 'details', this.value)">${esc(edu.details)}</textarea>
+                </div>
+                <button type="button" onclick="deleteEducation(${i})" class="px-3 py-1.5 rounded-lg bg-rose-500/10 text-rose-500 text-xs font-semibold">Delete Entry</button>
+              </div>`
+              )
+              .join("")}
+          </div>`;
+      } else if (activeEditorTab === "projects") {
+        body.innerHTML = `
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white">Projects (${state.projects.length})</h4>
+            <button type="button" onclick="addProject()" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500">+ Add New Project</button>
+          </div>
+          <div class="space-y-4">
+            ${state.projects
+              .map(
+                (proj, i) => `
+              <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-bold text-indigo-600 dark:text-cyan-400">Project #${i + 1}</span>
+                  <button type="button" onclick="deleteProject(${i})" class="px-2.5 py-1 rounded-lg bg-rose-500/10 text-rose-500 text-xs font-semibold">Delete</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="sm:col-span-2"><label class="${LABEL_CLS}">Title</label><input class="${INPUT_CLS}" value="${esc(proj.title)}" oninput="updateProject(${i}, 'title', this.value)" /></div>
+                  <div>
+                    <label class="${LABEL_CLS}">Category</label>
+                    <select class="${INPUT_CLS}" onchange="updateProject(${i}, 'category', this.value)">
+                      <option value="ai" ${proj.category === "ai" ? "selected" : ""}>AI/ML (ai)</option>
+                      <option value="nlp" ${proj.category === "nlp" ? "selected" : ""}>NLP (nlp)</option>
+                      <option value="cv" ${proj.category === "cv" ? "selected" : ""}>Computer Vision (cv)</option>
+                      <option value="web" ${proj.category === "web" ? "selected" : ""}>Web (web)</option>
+                    </select>
+                  </div>
+                  <div><label class="${LABEL_CLS}">Date / Year</label><input class="${INPUT_CLS}" value="${esc(proj.date)}" oninput="updateProject(${i}, 'date', this.value)" /></div>
+                  <div class="sm:col-span-2"><label class="${LABEL_CLS}">Tags (Comma-separated)</label><input class="${INPUT_CLS}" value="${esc((proj.tags || []).join(", "))}" oninput="updateProjectTags(${i}, this.value)" /></div>
+                  <div class="sm:col-span-3"><label class="${LABEL_CLS}">Description</label><textarea rows="2" class="${INPUT_CLS}" oninput="updateProject(${i}, 'description', this.value)">${esc(proj.description)}</textarea></div>
+                  <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div><label class="${LABEL_CLS}">GitHub URL</label><input class="${INPUT_CLS}" value="${esc(proj.github)}" oninput="updateProject(${i}, 'github', this.value)" /></div>
+                    <div><label class="${LABEL_CLS}">Demo URL</label><input class="${INPUT_CLS}" value="${esc(proj.demo)}" oninput="updateProject(${i}, 'demo', this.value)" /></div>
+                  </div>
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>`;
+      } else if (activeEditorTab === "publications") {
+        body.innerHTML = `
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white">Publications (${state.publications.length})</h4>
+            <button type="button" onclick="addPublication()" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500">+ Add Publication</button>
+          </div>
+          <div class="space-y-4">
+            ${state.publications
+              .map(
+                (pub, i) => `
+              <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-bold text-indigo-600 dark:text-cyan-400">Publication #${i + 1}</span>
+                  <button type="button" onclick="deletePublication(${i})" class="px-2.5 py-1 rounded-lg bg-rose-500/10 text-rose-500 text-xs font-semibold">Delete</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="sm:col-span-3"><label class="${LABEL_CLS}">Title</label><input class="${INPUT_CLS}" value="${esc(pub.title)}" oninput="updatePublication(${i}, 'title', this.value)" /></div>
+                  <div class="sm:col-span-2"><label class="${LABEL_CLS}">Venue</label><input class="${INPUT_CLS}" value="${esc(pub.venue)}" oninput="updatePublication(${i}, 'venue', this.value)" /></div>
+                  <div><label class="${LABEL_CLS}">Year</label><input class="${INPUT_CLS}" value="${esc(pub.year)}" oninput="updatePublication(${i}, 'year', this.value)" /></div>
+                  <div>
+                    <label class="${LABEL_CLS}">Status</label>
+                    <select class="${INPUT_CLS}" onchange="updatePublication(${i}, 'status', this.value)">
+                      <option value="Presented" ${pub.status === "Presented" ? "selected" : ""}>Presented</option>
+                      <option value="Submitted" ${pub.status === "Submitted" ? "selected" : ""}>Submitted</option>
+                      <option value="Published" ${pub.status === "Published" ? "selected" : ""}>Published</option>
+                    </select>
+                  </div>
+                  <div class="sm:col-span-2"><label class="${LABEL_CLS}">Authors</label><input class="${INPUT_CLS}" value="${esc(pub.authors)}" oninput="updatePublication(${i}, 'authors', this.value)" /></div>
+                  <div class="sm:col-span-3"><label class="${LABEL_CLS}">Summary</label><textarea rows="2" class="${INPUT_CLS}" oninput="updatePublication(${i}, 'summary', this.value)">${esc(pub.summary)}</textarea></div>
+                  <div class="sm:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div><label class="${LABEL_CLS}">Paper URL</label><input class="${INPUT_CLS}" value="${esc(pub.paperUrl)}" oninput="updatePublication(${i}, 'paperUrl', this.value)" /></div>
+                    <div><label class="${LABEL_CLS}">Code URL</label><input class="${INPUT_CLS}" value="${esc(pub.codeUrl)}" oninput="updatePublication(${i}, 'codeUrl', this.value)" /></div>
+                  </div>
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>`;
+      } else if (activeEditorTab === "skills") {
+        body.innerHTML = `
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white">Skill Categories (${state.skills.length})</h4>
+            <button type="button" onclick="addSkillGroup()" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500">+ Add Category</button>
+          </div>
+          <div class="space-y-3">
+            ${state.skills
+              .map(
+                (group, i) => `
+              <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2.5">
+                <div class="flex items-center gap-2">
+                  <input class="${INPUT_CLS}" placeholder="Category Name" value="${esc(group.category)}" oninput="updateSkillCategory(${i}, this.value)" />
+                  <button type="button" onclick="deleteSkillGroup(${i})" class="px-3 py-2 rounded-xl bg-rose-500/10 text-rose-500 text-xs font-semibold shrink-0">Delete</button>
+                </div>
+                <div>
+                  <label class="${LABEL_CLS}">Skills (Comma-separated)</label>
+                  <input class="${INPUT_CLS}" value="${esc((group.items || []).join(", "))}" oninput="updateSkillItems(${i}, this.value)" />
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>`;
+      } else if (activeEditorTab === "experience") {
+        body.innerHTML = `
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white">Experience &amp; Training (${state.experience.length})</h4>
+            <button type="button" onclick="addExperience()" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500">+ Add Experience</button>
+          </div>
+          <div class="space-y-4">
+            ${state.experience
+              .map(
+                (exp, i) => `
+              <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-bold text-indigo-600 dark:text-cyan-400">Experience #${i + 1}</span>
+                  <button type="button" onclick="deleteExperience(${i})" class="px-2.5 py-1 rounded-lg bg-rose-500/10 text-rose-500 text-xs font-semibold">Delete</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div><label class="${LABEL_CLS}">Role</label><input class="${INPUT_CLS}" value="${esc(exp.role)}" oninput="updateExperience(${i}, 'role', this.value)" /></div>
+                  <div><label class="${LABEL_CLS}">Period</label><input class="${INPUT_CLS}" value="${esc(exp.period)}" oninput="updateExperience(${i}, 'period', this.value)" /></div>
+                  <div class="sm:col-span-2"><label class="${LABEL_CLS}">Organization</label><input class="${INPUT_CLS}" value="${esc(exp.organization)}" oninput="updateExperience(${i}, 'organization', this.value)" /></div>
+                  <div class="sm:col-span-2"><label class="${LABEL_CLS}">Highlights (One bullet per line)</label><textarea rows="3" class="${INPUT_CLS}" oninput="updateExperienceHighlights(${i}, this.value)">${esc((exp.highlights || []).join("\n"))}</textarea></div>
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>`;
+      }
+    }
+
+    // ================= STATE MUTATORS =================
+    window.updateProfile = (key, val) => { state.profile[key] = val; renderAll(); };
+    window.addSocial = () => { state.socials.push({ name: "New Link", url: "https://", icon: "link" }); renderAll(); renderEditorTab(); };
+    window.updateSocial = (i, key, val) => { state.socials[i][key] = val; renderAll(); };
+    window.deleteSocial = (i) => { state.socials.splice(i, 1); renderAll(); renderEditorTab(); };
+
+    window.updateBio = (val) => { state.about.bioParagraphs = val.split(/\n\s*\n/).map((s) => s.trim()).filter(Boolean); renderAll(); };
+    window.updateInterests = (val) => { state.about.researchInterests = val.split(",").map((s) => s.trim()).filter(Boolean); renderAll(); };
+    window.addEducation = () => { state.about.education.push({ degree: "Degree Name", institution: "University", period: "2026", details: "" }); renderAll(); renderEditorTab(); };
+    window.updateEducation = (i, key, val) => { state.about.education[i][key] = val; renderAll(); };
+    window.deleteEducation = (i) => { state.about.education.splice(i, 1); renderAll(); renderEditorTab(); };
+
+    window.addProject = () => {
+      state.projects.unshift({ id: "proj-" + Date.now(), title: "New Project", category: "ai", date: String(new Date().getFullYear()), description: "Short description of your project.", tags: ["Python"], github: "https://github.com/shobuz123", demo: "" });
+      renderAll(); renderEditorTab();
+    };
+    window.updateProject = (i, key, val) => { state.projects[i][key] = val; renderAll(); };
+    window.updateProjectTags = (i, val) => { state.projects[i].tags = val.split(",").map((s) => s.trim()).filter(Boolean); renderAll(); };
+    window.deleteProject = (i) => { state.projects.splice(i, 1); renderAll(); renderEditorTab(); };
+
+    window.addPublication = () => {
+      state.publications.unshift({ id: "pub-" + Date.now(), title: "New Research Paper", venue: "Conference / Journal", year: String(new Date().getFullYear()), status: "Submitted", authors: state.profile.name, summary: "Brief summary of the paper.", paperUrl: "#", codeUrl: "" });
+      renderAll(); renderEditorTab();
+    };
+    window.updatePublication = (i, key, val) => { state.publications[i][key] = val; renderAll(); };
+    window.deletePublication = (i) => { state.publications.splice(i, 1); renderAll(); renderEditorTab(); };
+
+    window.addSkillGroup = () => { state.skills.push({ category: "New Category", items: ["Skill 1", "Skill 2"] }); renderAll(); renderEditorTab(); };
+    window.updateSkillCategory = (i, val) => { state.skills[i].category = val; renderAll(); };
+    window.updateSkillItems = (i, val) => { state.skills[i].items = val.split(",").map((s) => s.trim()).filter(Boolean); renderAll(); };
+    window.deleteSkillGroup = (i) => { state.skills.splice(i, 1); renderAll(); renderEditorTab(); };
+
+    window.addExperience = () => { state.experience.unshift({ role: "Role Title", organization: "Organization", period: "2026 – Present", highlights: ["Key achievement or responsibility."] }); renderAll(); renderEditorTab(); };
+    window.updateExperience = (i, key, val) => { state.experience[i][key] = val; renderAll(); };
+    window.updateExperienceHighlights = (i, val) => { state.experience[i].highlights = val.split("\n").map((s) => s.trim()).filter(Boolean); renderAll(); };
+    window.deleteExperience = (i) => { state.experience.splice(i, 1); renderAll(); renderEditorTab(); };
+
+    // ================= EXPORT UPDATED INDEX.HTML =================
+    function downloadUpdatedHtml() {
+      const clone = document.documentElement.cloneNode(true);
+
+      // Reset transient UI states inside the clone
+      const modal = clone.querySelector("#editor-modal");
+      if (modal) {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+      const editorBody = clone.querySelector("#editor-body");
+      if (editorBody) editorBody.innerHTML = "";
+
+      const toast = clone.querySelector("#toast");
+      if (toast) toast.classList.add("translate-y-20", "opacity-0", "pointer-events-none");
+
+      // Clear dynamically rendered containers so exported HTML stays lean
+      ["hero-container", "about-container", "projects-container", "publications-container", "experience-container", "skills-container", "contact-info-container"].forEach((id) => {
+        const el = clone.querySelector("#" + id);
+        if (el) el.innerHTML = "";
+      });
+
+      // Serialize and inject updated PORTFOLIO_DATA
+      let html = "<!DOCTYPE html>\n" + clone.outerHTML;
+      const serializedData = JSON.stringify(state, null, 2).replace(/<\/script>/gi, "<\\/script>");
+      const replacement = `/* === PORTFOLIO_DATA_START === */\n    const PORTFOLIO_DATA = ${serializedData};\n    /* === PORTFOLIO_DATA_END === */`;
+
+      const pattern = /\/\* === PORTFOLIO_DATA_START === \*\/[\s\S]*?\/\* === PORTFOLIO_DATA_END === \*\//;
+      if (!pattern.test(html)) {
+        showToast("Export marker not found.");
+        return;
+      }
+      html = html.replace(pattern, () => replacement);
+
+      const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Updated index.html downloaded! Ready for GitHub Pages.");
+    }
+
+    // ================= EVENT LISTENERS =================
+    // Project Filters
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeProjectFilter = btn.getAttribute("data-filter");
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          b.classList.remove("bg-indigo-600", "text-white");
+          b.classList.add("bg-white", "dark:bg-slate-900", "text-slate-600", "dark:text-slate-300", "border", "border-slate-200", "dark:border-slate-800");
+        });
+        btn.classList.add("bg-indigo-600", "text-white");
+        btn.classList.remove("bg-white", "dark:bg-slate-900", "text-slate-600", "dark:text-slate-300", "border", "border-slate-200", "dark:border-slate-800");
+        renderProjects();
+        lucide.createIcons();
+      });
+    });
+
+    // Dark / Light Theme Toggle
+    const htmlEl = document.documentElement;
+    if (localStorage.getItem("mhs-theme") === "light") {
+      htmlEl.classList.remove("dark");
+    } else {
+      htmlEl.classList.add("dark");
+    }
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      const isDark = htmlEl.classList.toggle("dark");
+      localStorage.setItem("mhs-theme", isDark ? "dark" : "light");
+    });
+
+    // Mobile Menu
+    const mobileMenu = document.getElementById("mobile-menu");
+    const menuOpenIcon = document.getElementById("menu-open-icon");
+    const menuCloseIcon = document.getElementById("menu-close-icon");
+    function toggleMobileMenu(forceClose = false) {
+      const isHidden = forceClose ? true : mobileMenu.classList.toggle("hidden");
+      if (forceClose) mobileMenu.classList.add("hidden");
+      menuOpenIcon.classList.toggle("hidden", !isHidden);
+      menuCloseIcon.classList.toggle("hidden", isHidden);
+    }
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => toggleMobileMenu());
+    document.querySelectorAll(".mobile-nav-link").forEach((l) => l.addEventListener("click", () => toggleMobileMenu(true)));
+
+    // Contact Form
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const sender = document.getElementById("contact-name").value.trim();
+      showToast(`Thanks, ${sender || "there"}! Your message has been recorded.`);
+      e.target.reset();
+    });
+
+    // Editor Modal Open/Close & Keyboard Shortcut (Ctrl+Shift+E)
+    const editorModal = document.getElementById("editor-modal");
+    function openEditor() {
+      editorModal.classList.remove("hidden");
+      editorModal.classList.add("flex");
+      renderEditorTab();
+      lucide.createIcons();
+    }
+    function closeEditor() {
+      editorModal.classList.add("hidden");
+      editorModal.classList.remove("flex");
+    }
+    document.getElementById("open-editor-btn").addEventListener("click", openEditor);
+    document.getElementById("close-editor-btn").addEventListener("click", closeEditor);
+    editorModal.addEventListener("click", (e) => { if (e.target === editorModal) closeEditor(); });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "e") {
+        e.preventDefault();
+        if (editorModal.classList.contains("hidden")) openEditor();
+        else closeEditor();
+      } else if (e.key === "Escape" && !editorModal.classList.contains("hidden")) {
+        closeEditor();
+      }
+    });
+
+    // Editor Tab Switching
+    document.querySelectorAll(".editor-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeEditorTab = btn.getAttribute("data-tab");
+        document.querySelectorAll(".editor-tab-btn").forEach((b) => {
+          b.classList.remove("bg-indigo-600", "text-white");
+          b.classList.add("text-slate-600", "dark:text-slate-300", "hover:bg-slate-100", "dark:hover:bg-slate-800");
+        });
+        btn.classList.add("bg-indigo-600", "text-white");
+        btn.classList.remove("text-slate-600", "dark:text-slate-300", "hover:bg-slate-100", "dark:hover:bg-slate-800");
+        renderEditorTab();
+      });
+    });
+
+    // Editor Footer Buttons
+    document.getElementById("download-html-btn").addEventListener("click", downloadUpdatedHtml);
+    document.getElementById("copy-json-btn").addEventListener("click", () => {
+      copyTextToClipboard(JSON.stringify(state, null, 2), "PORTFOLIO_DATA JSON copied!");
+    });
+    document.getElementById("reset-data-btn").addEventListener("click", () => {
+      const label = document.getElementById("reset-btn-label");
+      if (!resetArmed) {
+        resetArmed = true;
+        label.textContent = "Click again to confirm";
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(() => {
+          resetArmed = false;
+          label.textContent = "Reset to Default";
+        }, 3500);
+        return;
+      }
+      resetArmed = false;
+      label.textContent = "Reset to Default";
+      state = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      renderAll();
+      renderEditorTab();
+      showToast("Portfolio reset to default data.");
+    });
+
+    // Initial Render
+    renderAll();
+  </script>
+</body>
+</html>
